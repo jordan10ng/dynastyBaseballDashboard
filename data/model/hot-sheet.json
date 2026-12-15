@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:09:54.969Z",
+  "generatedAt": "2026-12-15T06:54:10.294Z",
   "season": {
     "bats": [
       {
@@ -285,7 +285,7 @@
           "d15": null,
           "d30": null,
           "d60": null,
-          "d90": 1
+          "d90": 0
         }
       },
       {
@@ -2559,32 +2559,6 @@
   "d90": {
     "bats": [
       {
-        "id": "06dqr",
-        "name": "Ethan Anderson",
-        "rank": 1971,
-        "positions": "C,1B,INF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 829,
-        "confidence": {
-          "hit": 90,
-          "power": 87,
-          "speed": 93
-        },
-        "delta": 3,
-        "prevOverall": 100,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 8,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 3
-        }
-      },
-      {
         "id": "061yp",
         "name": "Allan Castro",
         "rank": 2373,
@@ -2611,6 +2585,32 @@
         }
       },
       {
+        "id": "06dqr",
+        "name": "Ethan Anderson",
+        "rank": 1971,
+        "positions": "C,1B,INF",
+        "isPit": false,
+        "isTwoWay": false,
+        "overall": 108,
+        "sample": 829,
+        "confidence": {
+          "hit": 90,
+          "power": 87,
+          "speed": 93
+        },
+        "delta": 2,
+        "prevOverall": 100,
+        "ipPerGs": null,
+        "deltas": {
+          "season": 8,
+          "d7": null,
+          "d15": null,
+          "d30": null,
+          "d60": null,
+          "d90": 2
+        }
+      },
+      {
         "id": "06qnu",
         "name": "Jason Schiavone",
         "rank": 1812,
@@ -2624,37 +2624,11 @@
           "power": 88,
           "speed": 94
         },
-        "delta": 3,
+        "delta": 2,
         "prevOverall": 88,
         "ipPerGs": null,
         "deltas": {
           "season": 10,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 3
-        }
-      },
-      {
-        "id": "06gvf",
-        "name": "Cole Conn",
-        "rank": 2660,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 98,
-        "sample": 1173,
-        "confidence": {
-          "hit": 93,
-          "power": 91,
-          "speed": 95
-        },
-        "delta": 2,
-        "prevOverall": 92,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 6,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -2689,6 +2663,32 @@
         }
       },
       {
+        "id": "06alk",
+        "name": "Charlie Condon",
+        "rank": 268,
+        "positions": "1B,INF",
+        "isPit": false,
+        "isTwoWay": false,
+        "overall": 112,
+        "sample": 1134,
+        "confidence": {
+          "hit": 93,
+          "power": 90,
+          "speed": 95
+        },
+        "delta": 1,
+        "prevOverall": 105,
+        "ipPerGs": null,
+        "deltas": {
+          "season": 7,
+          "d7": null,
+          "d15": null,
+          "d30": null,
+          "d60": null,
+          "d90": 1
+        }
+      },
+      {
         "id": "05raq",
         "name": "Robert Moore",
         "rank": 2197,
@@ -2715,24 +2715,24 @@
         }
       },
       {
-        "id": "04yi5",
-        "name": "Eddys Leonard",
-        "rank": 2354,
-        "positions": "2B,3B,INF,LF,OF",
+        "id": "06dmp",
+        "name": "Max Anderson",
+        "rank": 849,
+        "positions": "2B,INF",
         "isPit": false,
         "isTwoWay": false,
-        "overall": 110,
-        "sample": 3236,
+        "overall": 111,
+        "sample": 1726,
         "confidence": {
-          "hit": 97,
-          "power": 96,
-          "speed": 98
+          "hit": 95,
+          "power": 93,
+          "speed": 97
         },
         "delta": 1,
-        "prevOverall": 109,
+        "prevOverall": 108,
         "ipPerGs": null,
         "deltas": {
-          "season": 1,
+          "season": 3,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -2871,32 +2871,6 @@
         }
       },
       {
-        "id": "06c5r",
-        "name": "Caden Bodine",
-        "rank": 445,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 106,
-        "sample": 579,
-        "confidence": {
-          "hit": 87,
-          "power": 83,
-          "speed": 91
-        },
-        "delta": 1,
-        "prevOverall": 91,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 15,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
         "id": "05t5m",
         "name": "Jacob Berry",
         "rank": 2437,
@@ -3027,24 +3001,50 @@
         }
       },
       {
-        "id": "05jq1",
-        "name": "D'Andre Smith",
-        "rank": 2747,
-        "positions": "LF,RF,OF",
+        "id": "05uav",
+        "name": "Cody Morissette",
+        "rank": 2668,
+        "positions": "2B,INF",
+        "isPit": false,
+        "isTwoWay": false,
+        "overall": 100,
+        "sample": 2123,
+        "confidence": {
+          "hit": 96,
+          "power": 95,
+          "speed": 97
+        },
+        "delta": 1,
+        "prevOverall": 95,
+        "ipPerGs": null,
+        "deltas": {
+          "season": 5,
+          "d7": null,
+          "d15": null,
+          "d30": null,
+          "d60": null,
+          "d90": 1
+        }
+      },
+      {
+        "id": "06gvf",
+        "name": "Cole Conn",
+        "rank": 2660,
+        "positions": "C",
         "isPit": false,
         "isTwoWay": false,
         "overall": 98,
-        "sample": 1163,
+        "sample": 1173,
         "confidence": {
           "hit": 93,
           "power": 91,
           "speed": 95
         },
         "delta": 1,
-        "prevOverall": 97,
+        "prevOverall": 92,
         "ipPerGs": null,
         "deltas": {
-          "season": 1,
+          "season": 6,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -3103,31 +3103,6 @@
           "d30": null,
           "d60": null,
           "d90": 3
-        }
-      },
-      {
-        "id": "066fg",
-        "name": "Gage Stanifer",
-        "rank": 778,
-        "positions": "SP,RP",
-        "isPit": true,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 313,
-        "confidence": {
-          "stuff": 94,
-          "control": 89
-        },
-        "delta": 2,
-        "prevOverall": 107,
-        "ipPerGs": 3.2473118279569895,
-        "deltas": {
-          "season": 1,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 2
         }
       },
       {
