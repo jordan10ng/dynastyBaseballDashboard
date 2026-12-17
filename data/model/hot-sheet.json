@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:35:20.002Z",
+  "generatedAt": "2026-12-17T15:57:41.647Z",
   "season": {
     "bats": [
       {
@@ -285,7 +285,7 @@
           "d15": null,
           "d30": null,
           "d60": null,
-          "d90": 0
+          "d90": null
         }
       },
       {
@@ -415,7 +415,7 @@
           "d15": null,
           "d30": null,
           "d60": null,
-          "d90": 1
+          "d90": 0
         }
       },
       {
@@ -2559,32 +2559,6 @@
   "d90": {
     "bats": [
       {
-        "id": "06dqr",
-        "name": "Ethan Anderson",
-        "rank": 1971,
-        "positions": "C,1B,INF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 829,
-        "confidence": {
-          "hit": 90,
-          "power": 87,
-          "speed": 93
-        },
-        "delta": 2,
-        "prevOverall": 100,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 8,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 2
-        }
-      },
-      {
         "id": "05uvx",
         "name": "Cameron Cauley",
         "rank": 1075,
@@ -2663,32 +2637,6 @@
         }
       },
       {
-        "id": "04fqi",
-        "name": "George Valera",
-        "rank": 1726,
-        "positions": "UT",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 2353,
-        "confidence": {
-          "hit": 96,
-          "power": 95,
-          "speed": 98
-        },
-        "delta": 1,
-        "prevOverall": 106,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 2,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
         "id": "061yp",
         "name": "Allan Castro",
         "rank": 2373,
@@ -2759,84 +2707,6 @@
         "ipPerGs": null,
         "deltas": {
           "season": 4,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "04ooy",
-        "name": "Marco Luciano",
-        "rank": 1412,
-        "positions": "LF,CF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 107,
-        "sample": 2656,
-        "confidence": {
-          "hit": 97,
-          "power": 96,
-          "speed": 98
-        },
-        "delta": 1,
-        "prevOverall": 105,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 2,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "05t5m",
-        "name": "Jacob Berry",
-        "rank": 2437,
-        "positions": "2B,3B,INF,RF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 105,
-        "sample": 2023,
-        "confidence": {
-          "hit": 96,
-          "power": 94,
-          "speed": 97
-        },
-        "delta": 1,
-        "prevOverall": 102,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 3,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "06433",
-        "name": "Kody Huff",
-        "rank": 2045,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 104,
-        "sample": 1649,
-        "confidence": {
-          "hit": 95,
-          "power": 93,
-          "speed": 96
-        },
-        "delta": 1,
-        "prevOverall": 90,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 14,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -2949,32 +2819,6 @@
         }
       },
       {
-        "id": "05ua6",
-        "name": "Noah Miller",
-        "rank": 2551,
-        "positions": "SS,INF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 100,
-        "sample": 2610,
-        "confidence": {
-          "hit": 97,
-          "power": 96,
-          "speed": 98
-        },
-        "delta": 1,
-        "prevOverall": 97,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 3,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
         "id": "06qnu",
         "name": "Jason Schiavone",
         "rank": 1812,
@@ -2993,32 +2837,6 @@
         "ipPerGs": null,
         "deltas": {
           "season": 10,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "06gvf",
-        "name": "Cole Conn",
-        "rank": 2660,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 98,
-        "sample": 1173,
-        "confidence": {
-          "hit": 93,
-          "power": 91,
-          "speed": 95
-        },
-        "delta": 1,
-        "prevOverall": 92,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 6,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -3145,86 +2963,11 @@
           "stuff": 93,
           "control": 88
         },
-        "delta": 2,
+        "delta": 1,
         "prevOverall": 99,
         "ipPerGs": 3.0128205128205128,
         "deltas": {
           "season": 5,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 2
-        }
-      },
-      {
-        "id": "06pge",
-        "name": "John Holobetz",
-        "rank": 1256,
-        "positions": "SP",
-        "isPit": true,
-        "isTwoWay": false,
-        "overall": 104,
-        "sample": 244,
-        "confidence": {
-          "stuff": 92,
-          "control": 86
-        },
-        "delta": 2,
-        "prevOverall": 101,
-        "ipPerGs": 4.58974358974359,
-        "deltas": {
-          "season": 3,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 2
-        }
-      },
-      {
-        "id": "06qra",
-        "name": "Bryce Mayer",
-        "rank": 1431,
-        "positions": "SP",
-        "isPit": true,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 196,
-        "confidence": {
-          "stuff": 91,
-          "control": 83
-        },
-        "delta": 1,
-        "prevOverall": 104,
-        "ipPerGs": 4.25,
-        "deltas": {
-          "season": 4,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "051gy",
-        "name": "Jace Beck",
-        "rank": 3109,
-        "positions": "RP",
-        "isPit": true,
-        "isTwoWay": false,
-        "overall": 103,
-        "sample": 226,
-        "confidence": {
-          "stuff": 92,
-          "control": 85
-        },
-        "delta": 1,
-        "prevOverall": 97,
-        "ipPerGs": 3.193548387096774,
-        "deltas": {
-          "season": 6,
           "d7": null,
           "d15": null,
           "d30": null,
