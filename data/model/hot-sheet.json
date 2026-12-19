@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:56:06.423Z",
+  "generatedAt": "2026-12-19T15:07:41.652Z",
   "season": {
     "bats": [
       {
@@ -2559,180 +2559,24 @@
   "d90": {
     "bats": [
       {
-        "id": "05uvx",
-        "name": "Cameron Cauley",
-        "rank": 1075,
-        "positions": "2B,SS,INF,CF,OF",
+        "id": "066eq",
+        "name": "Mitch Jebb",
+        "rank": 2351,
+        "positions": "2B,INF,CF,OF",
         "isPit": false,
         "isTwoWay": false,
-        "overall": 115,
-        "sample": 2170,
-        "confidence": {
-          "hit": 96,
-          "power": 95,
-          "speed": 97
-        },
-        "delta": 1,
-        "prevOverall": 111,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 4,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "04yi5",
-        "name": "Eddys Leonard",
-        "rank": 2354,
-        "positions": "2B,3B,INF,LF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 110,
-        "sample": 3236,
-        "confidence": {
-          "hit": 97,
-          "power": 96,
-          "speed": 98
-        },
-        "delta": 1,
-        "prevOverall": 109,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 1,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "06mhy",
-        "name": "Brandon Compton",
-        "rank": 705,
-        "positions": "LF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 108,
-        "sample": 676,
-        "confidence": {
-          "hit": 88,
-          "power": 85,
-          "speed": 92
-        },
-        "delta": 1,
-        "prevOverall": 102,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 6,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "05jq9",
-        "name": "Cayden Wallace",
-        "rank": 2082,
-        "positions": "3B,INF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 107,
-        "sample": 1943,
-        "confidence": {
-          "hit": 96,
-          "power": 94,
-          "speed": 97
-        },
-        "delta": 1,
-        "prevOverall": 101,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 6,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "060uv",
-        "name": "Leandro Pineda",
-        "rank": 2417,
-        "positions": "RF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 107,
-        "sample": 2307,
-        "confidence": {
-          "hit": 96,
-          "power": 95,
-          "speed": 97
-        },
-        "delta": 1,
-        "prevOverall": 103,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 4,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "05t5m",
-        "name": "Jacob Berry",
-        "rank": 2437,
-        "positions": "2B,3B,INF,RF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 105,
-        "sample": 2023,
-        "confidence": {
-          "hit": 96,
-          "power": 94,
-          "speed": 97
-        },
-        "delta": 1,
-        "prevOverall": 102,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 3,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "06fut",
-        "name": "Matthew Etzel",
-        "rank": 2428,
-        "positions": "LF,CF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 105,
-        "sample": 1472,
+        "overall": 102,
+        "sample": 1478,
         "confidence": {
           "hit": 94,
           "power": 92,
           "speed": 96
         },
         "delta": 1,
-        "prevOverall": 102,
+        "prevOverall": 98,
         "ipPerGs": null,
         "deltas": {
-          "season": 3,
+          "season": 4,
           "d7": null,
           "d15": null,
           "d30": null,
@@ -2767,32 +2611,6 @@
         }
       },
       {
-        "id": "06qnu",
-        "name": "Jason Schiavone",
-        "rank": 1812,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 98,
-        "sample": 912,
-        "confidence": {
-          "hit": 91,
-          "power": 88,
-          "speed": 94
-        },
-        "delta": 1,
-        "prevOverall": 88,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 10,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
         "id": "06gvf",
         "name": "Cole Conn",
         "rank": 2660,
@@ -2811,84 +2629,6 @@
         "ipPerGs": null,
         "deltas": {
           "season": 6,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "05jq1",
-        "name": "D'Andre Smith",
-        "rank": 2747,
-        "positions": "LF,RF,OF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 98,
-        "sample": 1163,
-        "confidence": {
-          "hit": 93,
-          "power": 91,
-          "speed": 95
-        },
-        "delta": 1,
-        "prevOverall": 97,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 1,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "05y2j",
-        "name": "Noah Cardenas",
-        "rank": 2930,
-        "positions": "C",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 98,
-        "sample": 1629,
-        "confidence": {
-          "hit": 95,
-          "power": 93,
-          "speed": 96
-        },
-        "delta": 1,
-        "prevOverall": 97,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 1,
-          "d7": null,
-          "d15": null,
-          "d30": null,
-          "d60": null,
-          "d90": 1
-        }
-      },
-      {
-        "id": "06qjv",
-        "name": "Trevor Austin",
-        "rank": 3320,
-        "positions": "2B,3B,INF",
-        "isPit": false,
-        "isTwoWay": false,
-        "overall": 95,
-        "sample": 1011,
-        "confidence": {
-          "hit": 92,
-          "power": 89,
-          "speed": 94
-        },
-        "delta": 1,
-        "prevOverall": 92,
-        "ipPerGs": null,
-        "deltas": {
-          "season": 3,
           "d7": null,
           "d15": null,
           "d30": null,
