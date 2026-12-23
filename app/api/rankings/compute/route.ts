@@ -305,17 +305,8 @@ export async function POST() {
     fullProspectRanked.sort((a, b) => a.avgRank - b.avgRank)
 
     // --- UNIFIED CONSENSUS ---
-    // A player's overall placement is only untrustworthy when it's mostly built
-    // from absence penalties rather than real rankings — e.g. missing from most
-    // overall boards, so the "average" is mostly synthetic worst-case filler. In
-    // that case, don't compare a prospect-pool percentile directly against the
-    // overall pool — the same percentile in a 500-name pool and a 2000-name pool
-    // isn't the same caliber, so it always overrates the prospect. Instead, anchor
-    // the player directly between its nearest neighbors in prospect-only order,
-    // same mechanism as open-universe candidates. Players with a genuinely
-    // trustworthy overall placement keep that real percentile untouched, no matter
-    // how a narrower prospect-only pool would rate them.
-    const REAL_COVERAGE_THRESHOLD = 0.5
+    // Anyone on at least one overall list keeps that overall placement. Prospects on
+    // no overall list go to the end, in prospect-list order (see build-blend-rank.js).
     const overallPctById: Record<string, number> = {}
     const overallCoverageById: Record<string, number> = {}
     overallRanked.forEach((p, i) => { overallPctById[p.id] = (i + 1) / overallRanked.length; overallCoverageById[p.id] = p.realCoverage })
@@ -323,24 +314,19 @@ export async function POST() {
     const combinedIds = new Set<string>()
     const combined: Array<{ id: string; name: string; pct: number }> = []
     for (const p of overallRanked) {
-      const untrustworthy = p.realCoverage < REAL_COVERAGE_THRESHOLD
-      const hasProspectData = (prospectEntries[p.id]?.length ?? 0) > 0
-      if (untrustworthy && hasProspectData) continue // anchored via xCandidates below instead
       combinedIds.add(p.id)
       combined.push({ id: p.id, name: p.name, pct: overallPctById[p.id] })
     }
     combined.sort((a, b) => a.pct - b.pct)
 
-    // --- X CANDIDATES (prospects without a trustworthy overall placement + open universe) ---
-    // Inserted in build-blend-rank.js by anchoring directly between two neighboring
-    // spine members at a given prospect-order position, rather than competing on
-    // raw percentile — a prospect-only signal shouldn't be scaled as if it were
-    // drawn from the same size pool as the overall board.
+    // --- X CANDIDATES (prospects on no overall list + open universe) ---
+    // Placed in build-blend-rank.js: prospects are appended after the overall list,
+    // then each open-universe player goes behind the Nth ranked prospect.
     const xCandidates: Array<{ id: string | null; name: string; position: string; team: string; targetPPosition: number }> = []
 
     let spineSoFar = 0
     for (const p of fullProspectRanked) {
-      if (combinedIds.has(p.id)) { spineSoFar++; continue } // already placed via a trustworthy overall spot
+      if (combinedIds.has(p.id)) { spineSoFar++; continue } // already placed by the overall lists
       xCandidates.push({ id: p.id, name: p.name, position: '', team: '', targetPPosition: Math.max(spineSoFar, 1) })
     }
     const anchoredProspectIds = new Set(xCandidates.map(x => x.id).filter(Boolean))

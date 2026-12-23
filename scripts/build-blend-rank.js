@@ -65,15 +65,30 @@ unranked.sort((a,b)=>a.model_rank-b.model_rank);
 ranked.forEach((r,i)=>r.final_rank=i+1);
 unranked.forEach((r,i)=>r.final_rank=ranked.length+i+1);
 
-// --- Insert X candidates ---
+// --- Append prospects that no overall list ranks ---
+// They go after everyone who has an overall rank, in prospect-list order.
+const prospectOnlyIds = new Set();
+for (const { id } of (rankings.prospects ?? [])) {
+  const player = players[id];
+  if (!player) continue;
+  const modelEntry = modelMap[id];
+  prospectOnlyIds.add(id);
+  ranked.push({ fantraxId: id, name: player.name, age: player.age, cns_rank: null, model_rank: modelEntry?.model_rank ?? null,
+    blended_rank: null, overall: modelEntry?.overall ?? null, dynasty_score: modelEntry?.dynasty_score ?? null,
+    level: modelEntry?.level ?? null, pos_type: modelEntry?.pos_type ?? null, mlbam_id: modelEntry?.mlbam_id ?? player.mlbam_id ?? null,
+    final_rank: ranked.length + 1 });
+}
+
+// --- Insert open-universe players ---
+// Open slot N goes right behind the Nth ranked prospect (or the last one if N runs past the end).
 // nonGradRanked: consensus-ranked players with minors_rank (non-graduated prospects), sorted by final_rank
-const xCandidates = rankings.xCandidates ?? [];
+const xCandidates = (rankings.xCandidates ?? []).filter(x => !prospectOnlyIds.has(x.id));
 const nonGradRanked = ranked.filter(r => players[r.fantraxId]?.minors_rank !== undefined);
 // nonGradRanked is already sorted by final_rank since ranked is sorted
 
 const xEntries = [];
 for (const xc of xCandidates) {
-  const anchor = nonGradRanked[xc.targetPPosition - 1];
+  const anchor = nonGradRanked[Math.min(xc.targetPPosition, nonGradRanked.length) - 1];
   if (!anchor) continue;
   const modelEntry = xc.id ? modelMap[xc.id] : null;
   const player = xc.id ? players[xc.id] : null;
